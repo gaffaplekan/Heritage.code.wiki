@@ -54,26 +54,36 @@ So the first thing I started doing was creating vector objects for the letters.
 </div>
 <p>&nbsp;</p>
 To create this project, and after consulting with my professor, I chose to work in p5.js. At the beginning, I had no experience with coding at all, so I spent the first week watching tutorials and learning the basics of creative coding. Step by step, I started integrating the ornament-letters into the code, connecting them to the Cyrillic keyboard layout.
+
+Each letter has two versions: a horizontal-vertical one and a diagonal one. I wanted to include both for the sake of variety, so I decided to add a Shift system — when Shift is pressed, the diagonal version is used.
 <p>&nbsp;</p>
 
 
 ![gif2](https://github.com/user-attachments/assets/5bc24401-0117-4d1c-aeb1-e64c151eef2b)
-https://editor.p5js.org/gaffa/full/9JRs7a9SV
+https://editor.p5js.org/gaffa/full/iYKEFd4_L
 <p>&nbsp;</p>
+
+
+
 During the process and experiments, I came across a cluster of similar websites that were also dedicated to encoding with vyshyvanka patterns. At first, I was a bit disappointed that I wasn’t the first to combine coding algorithms with ornament. However, I soon noticed that these sites only worked as a code for a single, complete pattern, ignoring the usual sentence structure of language. I, on the other hand, wanted to create a full system for writing, where it would be possible to include a large number of sentences, using the patterns as a sort of cipher.
 
-
 <p>&nbsp;</p>
-<div style="display:flex; padding:0; margin:20px;">
-  <img src="https://github.com/user-attachments/assets/f6ade957-c5cc-48f5-a918-4bd3b370df74" width="1000" style="margin:0; padding:0;">
-</div>
-https://vyshyvka.ukrzen.in.ua/
+<img width="985" height="525,6" alt="image" src="https://github.com/user-attachments/assets/835b00cb-f675-4295-a838-71d5513c335f" />
 
+Текстова вишиванка - https://vyshyvka.ukrzen.in.ua/
 <p>&nbsp;</p>
-<div style="display:flex; padding:0; margin:20px;">
-<img src="https://github.com/user-attachments/assets/bb4ea7a2-9cd4-4efc-9774-eb899c2b0876" width="1000" style="margin:0; padding:0;">
-</div>
+<img width="861" height="591" alt="image" src="https://github.com/user-attachments/assets/2217c2b8-9156-48ba-80b6-a13656f16d15" />
+
+Ornament Name - https://ornament.name/creator
 
 ***
+## Continuation of the work:
 
+Next, I started implementing the layering with a sideways offset.
+<p>&nbsp;</p>
+![gif5](https://github.com/user-attachments/assets/07cc39c6-92ba-45b6-b4d0-c30b9bb46b19)
+<p>&nbsp;</p>
+After that, I repeated each letter’s ornament four times so that it would spread out horizontally and vertically.
+<p>&nbsp;</p>
+![gif6](https://github.com/user-attachments/assets/f4e0a97e-3dab-43a7-8906-4df0a629d320)
 

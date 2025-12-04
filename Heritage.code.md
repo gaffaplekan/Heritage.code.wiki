@@ -19,8 +19,8 @@ Volodymyr Pidhornyak succeeded in deciphering these codes and translating their 
 
 <p>&nbsp;</p>
 <div style="display:flex; padding:0; margin:0;">
-  <img src="https://github.com/user-attachments/assets/f433ef6a-f312-46fc-b920-729ef714da7a" width="500" style="margin:0; padding:0;">
-  <img src="https://github.com/user-attachments/assets/c309f699-5876-4de5-9cd1-edf1cdfd4a39" width="500" style="margin:0; padding:0;">
+  <img src="https://github.com/user-attachments/assets/f433ef6a-f312-46fc-b920-729ef714da7a" width="400" style="margin:0; padding:0;">
+  <img src="https://github.com/user-attachments/assets/c309f699-5876-4de5-9cd1-edf1cdfd4a39" width="400" style="margin:0; padding:0;">
 </div>
 
 

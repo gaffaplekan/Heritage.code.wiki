@@ -95,7 +95,7 @@ The initial system was built.
 ## Creating the Layout
 Next, I moved on to creating the template. I wanted it to be clear, simple, with a touch of retro and coding style. To achieve this, I focused on accent colors that work well together and a dark version of the site. 
 
-<img width="1152" height="648" alt="layout" src="https://github.com/user-attachments/assets/bda2faae-2e5e-4b09-a9c6-714cfa40264f" />
+<img width="921,6" height="518,4" alt="layout" src="https://github.com/user-attachments/assets/bda2faae-2e5e-4b09-a9c6-714cfa40264f" />
 
 
 I divided the interface into zones and windows:

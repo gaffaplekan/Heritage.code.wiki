@@ -37,7 +37,8 @@ Volodymyr Pidhornyak succeeded in deciphering these codes and translating their 
 
 3. **Designing the page layout in Figma**
    - Transferring the layout into code  
-   - Creating an interactive keyboard on the website  
+   - Creating an interactive keyboard on the website
+4. Implementing the layout and mechanics, building the website
 
 ***
 
@@ -77,13 +78,61 @@ During the process and experiments, I came across a cluster of similar websites 
 Ornament Name - https://ornament.name/creator
 
 ***
-## Continuation of the work:
+## Continuation of the work
 
 Next, I started implementing the layering with a sideways offset.
-<p>&nbsp;</p>
-![gif5](https://github.com/user-attachments/assets/07cc39c6-92ba-45b6-b4d0-c30b9bb46b19)
-<p>&nbsp;</p>
+
+![gif5](https://github.com/user-attachments/assets/735a73ba-0df3-406d-89f6-def6c921c592)
+
 After that, I repeated each letter’s ornament four times so that it would spread out horizontally and vertically.
-<p>&nbsp;</p>
-![gif6](https://github.com/user-attachments/assets/f4e0a97e-3dab-43a7-8906-4df0a629d320)
+
+![gif6](https://github.com/user-attachments/assets/fbf223ec-b17d-4b67-83d0-4512e4235c3a)
+
+The initial system was built.
+
+***
+
+## Creating the Layout
+Next, I moved on to creating the template. I wanted it to be clear, simple, with a touch of retro and coding style. To achieve this, I focused on accent colors that work well together and a dark version of the site. 
+
+<img width="1152" height="648" alt="layout" src="https://github.com/user-attachments/assets/bda2faae-2e5e-4b09-a9c6-714cfa40264f" />
+
+
+I divided the interface into zones and windows:
+
+1. Information panel — containing the text and a short description of the project
+1. Main window — where the ornament is created
+1. Text input window
+1. Interactive keyboard
+
+I wanted to integrate the keyboard directly on the site for the convenience of users who don’t have a Cyrillic keyboard layout.
+
+
+***
+## Integrating the Layout
+
+The first version looked like this:
+
+https://github.com/user-attachments/assets/ad04f608-cd73-44f5-a375-da87efdf14fc
+
+I ran into a problem where the ornament was a bit too large and it was impossible to see it completely. So, I decided to reduce the size of the ornament and add the ability to move it within the field using the mouse or the keyboard arrows, allowing the entire ornament to be seen.
+
+https://github.com/user-attachments/assets/9462fe13-b213-46e9-8fe9-71ad056a9eaa
+
+Next, I began refining the ornament creation, this time implementing horizontal generation.
+
+https://github.com/user-attachments/assets/6252e015-7ee0-4413-98b3-3f026af2b7db
+
+https://editor.p5js.org/gaffa/full/7Pjihn0qN
+
+At this stage, the project is still in development and requires further refinement, but I am already satisfied with the results achieved so far.
+
+***
+## Goals for Improvement:
+
+I would like to further refine several aspects of the project:
+
+* Reduce the spacing between diagonally generated ornaments.
+* Fix the interactive keyboard(problem with "?")
+* Enable the input and display of longer text.
 

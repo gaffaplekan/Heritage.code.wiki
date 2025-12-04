@@ -6,8 +6,8 @@ The project emerged within the course Nouvelles Narrations Numériques, whose go
 
 <p>&nbsp;</p>
 <div style="display:flex; padding:0; margin:0;">
-  <img src="https://github.com/user-attachments/assets/00584a58-581e-45f6-a85f-80ae89f96436" width="250" style="margin:0; padding:0;">
-  <img src="https://github.com/user-attachments/assets/00584a58-581e-45f6-a85f-80ae89f96436" width="250" style="margin:0; padding:0;">
+  <img src="https://github.com/user-attachments/assets/00584a58-581e-45f6-a85f-80ae89f96436" width="400" style="margin:0; padding:0;">
+  <img src="https://github.com/user-attachments/assets/00584a58-581e-45f6-a85f-80ae89f96436" width="400" style="margin:0; padding:0;">
 </div>
 <p>&nbsp;</p>
 

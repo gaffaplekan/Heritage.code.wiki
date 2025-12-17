@@ -127,12 +127,4 @@ https://editor.p5js.org/gaffa/full/7Pjihn0qN
 
 At this stage, the project is still in development and requires further refinement, but I am already satisfied with the results achieved so far.
 
-***
-## Goals for Improvement:
-
-I would like to further refine several aspects of the project:
-
-* Reduce the spacing between diagonally generated ornaments.
-* Fix the interactive keyboard(problem with "?")
-* Enable the input and display of longer text.
 

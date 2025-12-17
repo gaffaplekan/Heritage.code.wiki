@@ -123,8 +123,8 @@ Next, I began refining the ornament creation, this time implementing horizontal 
 
 https://github.com/user-attachments/assets/6252e015-7ee0-4413-98b3-3f026af2b7db
 
-https://editor.p5js.org/gaffa/full/7Pjihn0qN
-https://gaffaplekan.github.io/Heritage.code/
+P5: https://editor.p5js.org/gaffa/full/7Pjihn0qN
+WEBPAGE: https://gaffaplekan.github.io/Heritage.code
 
 At this stage, the project is still in development and requires further refinement, but I am already satisfied with the results achieved so far.
 
